@@ -1,105 +1,77 @@
-A　[为什么春秋战国时期有些人的名字很奇怪，像是外文音译？](https://www.bilibili.com/video/BV1k3m2zMEmi/)
+[为什么春秋战国时期有些人的名字很奇怪，像是外文音译？](https://www.bilibili.com/video/BV1k3m2zMEmi/)
 
-拾光秘档　·　2026-12-17 10:00（北京时间）　·　BV1k3m2zMEmi  
-[知乎问题](https://www.zhihu.com/question/32157112)　·　[片段索引](data/segments.csv)　·　[返回首页](README.md)
+拾光秘档　·　2026 年 12 月 17 日 10:00（北京时间）　·　[知乎原题](https://www.zhihu.com/question/32157112)　·　[回首页](README.md)
 
-建议先看 A08、A12，再看 A06。前三段里有常见笑话和古诗，单独出现时参考价值有限。
+A01　[00:39–00:57](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=39)　·　[LEON](https://www.zhihu.com/question/32157112/answer/3494115366)　·　2024-08-10　·　搜「张家辉」
 
-点击时间打开对应片段，点击答主名进入原答。若跳转失效，请按左侧时间拖动进度条。原答内可搜索各段给出的关键词。日期取自知乎显示的发布或编辑日期。除引号中的短语外，以下以摘要为主。
+要是张家辉报名字，旁边有人听着口音往下记，最后会写成什么？LEON 和视频用的都是这个玩笑。
 
-A01　[00:39–00:57](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=39)　·　[LEON](https://www.zhihu.com/question/32157112/answer/3494115366)　·　2024-08-10  
-原答检索词「张家辉」
+A02　[01:39–02:45](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=99)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03　·　搜「字数」
 
-把张家辉的姓名交给听口音的记录者，借此解释音译。这个网络梗流传很广，单看它证据较弱。
+把《越人歌》的音译和意译放在一起，连字数都对不上。接着两边都问，楚国和越国挨得这么近还听不懂，中原人听了会怎么样？
 
-A02　[01:39–02:45](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=99)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03  
-原答检索词「字数」
+A03　[02:48–03:13](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=168)　·　[追影者也](https://www.zhihu.com/question/32157112/answer/2170538494)　·　2021-12-10　·　搜「小光」
 
-比较《越人歌》的音译和意译，先说字数对不上，再从楚、越两个邻国语言不通推到中原人理解更难。古诗本身是公共材料。
+先把阖闾解释成“小光”，再把夫差解释成“男子汉”。这两个说法在追影者也的回答里是挨着的。
 
-A03　[02:48–03:13](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=168)　·　[追影者也](https://www.zhihu.com/question/32157112/answer/2170538494)　·　2021-12-10  
-原答检索词「小光」
+A04　[03:26–03:35](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=206)　·　[三种不同的红色](https://www.zhihu.com/question/32157112/answer/55009895)　·　2016-06-29　·　搜「584」
 
-视频在解释阖闾、夫差时接连采用“小光”和“男子汉”两种释义。相同解释在更早转载中也能找到。
+视频和原答都提到公元前 584 年，接着讲申公巫臣怎么教吴人驾车、列阵。
 
-A04　[03:26–03:35](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=206)　·　[三种不同的红色](https://www.zhihu.com/question/32157112/answer/55009895)　·　2016-06-29  
-原答检索词「584」
+A05　[03:44–04:04](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=224)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03　·　搜「长颈鸟喙」
 
-先说公元前 584 年，再讲申公巫臣教吴人使用战车、列阵。这一史例单独看辨识度有限。
+勾践剑上的名字怎么写？瓯南生和视频都从剑上的铭文讲到越人崇鸟，再引出范蠡形容勾践的“长颈鸟喙”。
 
-A05　[03:44–04:04](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=224)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03  
-原答检索词「长颈鸟喙」
+A06　[04:05–05:54](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=245)　·　[盖因斯iFortune](https://www.zhihu.com/question/32157112/answer/3495351738)　·　2024-05-11　·　搜「齐头式」
 
-从勾践剑铭文延伸到越人崇鸟，再用勾践外貌支持哪种写法更正式。答主将其列为个人推测，视频说得更肯定。
+从苏州、杭州聊到伦敦、巴黎，接着拿马陵、兰陵打比方。姑苏、姑蔑、余杭、余姚、余暨、乌伤、乌程、句容、句章，这九个地名在原答和字幕里排得一模一样。讲完姑苏、余杭的意思，两边又依次讲了禹航、乌伤、无锡和会稽的故事。
 
-A06　[04:05–05:54](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=245)　·　[盖因斯iFortune](https://www.zhihu.com/question/32157112/answer/3495351738)　·　2024-05-11  
-原答检索词「齐头式」
+[04:44　从姑苏一直排到句章](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=284)
 
-都从苏杭转到伦敦、巴黎，再用马陵和兰陵解释地名结构。列出江南地名之后，双方还依次讨论姑苏和余杭的泰语解释、禹航的传说，以及乌伤、无锡和会稽。
+![04:44　从姑苏一直排到句章](images/A-04m44s.png)
 
-原答和视频都先对比“马陵、兰陵”与百越地名，再把姑苏、姑蔑、余杭、余姚、余暨、乌伤、乌程、句容、句章排成同一串。更有辨识度的是举例次序和前后衔接。郑张尚芳的研究本身可能是共同来源。
+A07　[06:03–06:45](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=363)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03　·　搜「昭滑」
 
-[04:44.02　从姑苏到句章的九个地名](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=284)
+讲完斗子文，又讲昭滑、淖齿、庄蹻这几个名字各有多少种写法。瓯南生在昭滑和淖齿中间还写了唐昧，视频跳过了他。
 
-![BV1k3m2zMEmi 画面 04:44.02，从姑苏到句章的九个地名](images/a284.png)
+A08　[07:00–07:51](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=420)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03　·　搜「小弱鸡」
 
-A07　[06:03–06:45](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=363)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03  
-原答检索词「昭滑」
+不寿、无余、无颛、无彊，挨个儿念下来，07:09 的字幕写的是“短命鬼、没优点、不善良、小弱鸡”。瓯南生的四个外号也是这个顺序。接着两边都讲了越王连着几代用“无”字、避讳和楚国史官选字。到 07:40，连“传统缺德”这个说法也出现了。
 
-先说斗子文的名字，再讲昭滑、淖齿、庄蹻的异写。视频略去了原答中间的唐昧，保留其余次序。
+[07:04　不寿、无余、无颛、无彊](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=424)
 
-A08　[07:00–07:51](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=420)　·　[瓯南生](https://www.zhihu.com/question/32157112/answer/3492956345)　·　2024-06-03  
-原答检索词「小弱鸡」
+![07:04　不寿、无余、无颛、无彊](images/A-07m04s.png)
 
-四位越王的次序相同。07:09 的四个口语化称呼与原答逐项对应。往后，两边都把反复使用“无”字、避讳、楚国史官选字联系起来，还使用了同一说法“传统缺德”。
+[07:09　四位越王的外号](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=429)
 
-原答先说这几个名字“更有可能”出自楚方，末尾也保留了其他解释。视频在 07:26 左右用了“唯一的解释”。用词和举例高度对应，断言的强弱有差别。
+![07:09　四位越王的外号](images/A-07m09s.png)
 
-[07:04.02　依次列出四位越王](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=424)
+[07:40　“传统缺德”](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=460)
 
-![BV1k3m2zMEmi 画面 07:04.02，依次列出四位越王](images/a424.png)
+![07:40　“传统缺德”](images/A-07m40s.png)
 
-[07:09.02　四个口语化称呼](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=429)
+A09　[08:53–09:18](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=533)　·　[追影者也](https://www.zhihu.com/question/32157112/answer/2170538494)　·　2021-12-10　·　搜「411」
 
-![BV1k3m2zMEmi 画面 07:09.02，四个口语化称呼](images/a429.png)
+从姬、姜这些带女字旁的姓讲到家族开枝散叶。说到一个姬姓能分出多少支，原答和视频给的数字都是 411。
 
-[07:40.22　使用“传统缺德”一词](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=460)
+A10　[09:39–10:35](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=579)　·　[易水寒](https://www.zhihu.com/question/32157112/answer/2166749618)　·　2023-12-18　·　搜「商於十五城」
 
-![BV1k3m2zMEmi 画面 07:40.22，使用“传统缺德”一词](images/a460.png)
+商鞅这辈子换过几个称呼？叫秦王“嬴政”礼貌吗？孔子的祖先又怎么跟华督扯上了关系？易水寒的回答和视频按这个顺序讲了下去。
 
-A09　[08:53–09:18](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=533)　·　[追影者也](https://www.zhihu.com/question/32157112/answer/2170538494)　·　2021-12-10  
-原答检索词「411」
+A11　[10:49–11:03](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=649)　·　[三种不同的红色](https://www.zhihu.com/question/32157112/answer/55009895)　·　2016-06-29　·　搜「声子」
 
-从女字旁的古姓谈到支系分化，两边都给出姬姓衍生出 411 个姓氏或支系的数字。数字本身不能证明来源。
+从南子姓子，聊到《左传》开头的孟子、声子、仲子。三个人的出场顺序也一样。
 
-A10　[09:39–10:35](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=579)　·　[易水寒](https://www.zhihu.com/question/32157112/answer/2166749618)　·　2023-12-18  
-原答检索词「公孙秧」
+A12　[11:03–12:06](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=663)　·　[易水寒](https://www.zhihu.com/question/32157112/answer/2166749618)　·　2023-12-18　·　搜「云长羽」
 
-对商鞅的多种称呼、以嬴政称呼秦王是否得体、孔氏先祖和华督的故事，按同样的顺序展开。
+易水寒讲完百里奚的儿子孟明视，顺手开了个玩笑，关羽要是穿越到先秦，就得叫“云长羽”。视频把孟姜女和晋秦联姻放到了前面，讲到孟明视时，下一位出场的还是关羽。
 
-A11　[10:49–11:03](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=649)　·　[三种不同的红色](https://www.zhihu.com/question/32157112/answer/55009895)　·　2016-06-29  
-原答检索词「声子」
+[12:05　关羽到了春秋，叫“云长羽”](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=725)
 
-从南子姓子引出《左传》开头的三位女性，依次用孟子、声子和仲子解释女子的称呼。
+![12:05　关羽到了春秋，叫“云长羽”](images/A-12m05s.png)
 
-A12　[11:03–12:06](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=663)　·　[易水寒](https://www.zhihu.com/question/32157112/answer/2166749618)　·　2023-12-18  
-原答检索词「云长羽」
+A13　[12:09–12:47](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=729)　·　[英倫季風](https://www.zhihu.com/question/32157112/answer/2156454349)　·　2021-10-06　·　搜「杵臼」
 
-孟姜女的家庭排行、晋秦通婚与鲁卫郑的并列方式相近。接着视频回到孟明视，再把穿越到先秦的关羽称作“云长羽”。原答把这则玩笑放在婚姻讨论之前。
+从目夷字子鱼，讲到几种语言里“鱼”的读音，后来又说到舂粮食的杵臼和人名宜臼。英倫季風中间还举了乐喜的例子，视频没讲这一段。
 
-答主以“假如关羽生活在先秦”为例，又称他为“云长羽”。视频挪动了笑话在整段中的位置，保留了与孟明视相连的讲法。
-
-[12:05.03　用“云长羽”解释名与字连称](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=725)
-
-![BV1k3m2zMEmi 画面 12:05.03，用“云长羽”解释名与字连称](images/a725.png)
-
-A13　[12:09–12:47](https://www.bilibili.com/video/BV1k3m2zMEmi/?t=729)　·　[英倫季風](https://www.zhihu.com/question/32157112/answer/2156454349)　·　2021-10-06  
-原答检索词「杵臼」
-
-以目夷和子鱼的关系提出跨语言读音猜测，再转向杵臼和宜臼的古词解释。视频跳过了答文中间的乐喜一例。
-
-关于转载路径　·　[2024 年 7 月的《知乎日报》转载](https://m.creaders.net/news/page/1269921)已经同时刊有瓯南生、追影者也的回答。公开资料无法确定制作者经由哪个渠道读到相关内容。
-
-截图为对应视频的公开画面，保留原有字幕和水印，仅供逐处核查。对照不判断历史观点的真伪、最早出处或授权状态。
-
-[返回首页](README.md)　·　[查看核对方法](method.md)
+[回首页](README.md)　·　[原答和时间表](data/segments.csv)
